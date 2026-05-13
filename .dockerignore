@@ -1,0 +1,17 @@
+.github
+.git
+*.md
+.vscode
+.gitignore
+Makefile
+docs
+.eslintcache
+.gocache
+web/default/node_modules
+web/classic/node_modules
+web/default/dist
+web/classic/dist
+web/default/.rsbuild
+web/default/.tanstack
+web/default/package-lock.json
+!THIRD-PARTY-LICENSES.md
